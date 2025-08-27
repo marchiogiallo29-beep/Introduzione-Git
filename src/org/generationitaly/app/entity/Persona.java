@@ -39,4 +39,12 @@ public class Persona {
 		this.cognome = cognome;
 	}
 
+	@Override
+	public String toString() {
+		return "Persona [id=" + id + ", codiceFiscale=" + codiceFiscale + ", nome=" + nome + ", cognome=" + cognome
+				+ "]";
+	}
+	
+	
+
 }

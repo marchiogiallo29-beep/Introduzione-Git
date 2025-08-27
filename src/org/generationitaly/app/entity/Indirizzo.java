@@ -58,4 +58,12 @@ public class Indirizzo {
 		this.provincia = provincia;
 	}
 
+	@Override
+	public String toString() {
+		return "Indirizzo [id=" + id + ", via=" + via + ", numeroCivico=" + numeroCivico + ", cap=" + cap + ", comune="
+				+ comune + ", provincia=" + provincia + "]";
+	}
+	
+	
+
 }
